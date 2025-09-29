@@ -1,0 +1,17 @@
+--- Artifacts from ML Training ---
+house_model.pkl
+house_label_encoders.pkl
+house_scaler.pkl
+house_feature_names.pkl
+
+--- Streamlit/Python Specific ---
+pycache/
+*.pyc
+.ipynb_checkpoints
+
+--- Data ---
+Uncomment this if you want to exclude the large training data itself
+data.csv
+--- Operating System Files ---
+.DS_Store
+Thumbs.db
